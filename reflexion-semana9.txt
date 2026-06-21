@@ -1,0 +1,8 @@
+Es fundamental que las plataformas tecnológicas comunitarias funcionen de manera estable y segura
+porque son el espacio principal donde las personas se organizan y acceden a servicios esenciales.
+Si un servidor es inestable, los usuarios pierden confianza y la comunicación se interrumpe constantemente.
+Por otro lado, la seguridad protege los datos sensibles de la comunidad frente a robos o ciberataques.
+Un servidor bien monitoreado, con logs claros y puertos seguros garantiza la continuidad del servicio.
+Esto permite que los miembros de la comunidad puedan interactuar sin miedo a perder su información.
+La infraestructura tecnológica no es solo código, sino el pilar que sostiene la confianza y la privacidad.
+En resumen, cuidar el servidor es cuidar a la comunidad, asegurando su bienestar digital y su crecimiento.
